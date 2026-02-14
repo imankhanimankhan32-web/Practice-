@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Counter App</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      display: block;
+      justify-content: first baseline;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .counter-box {
+      background: #742323;
+      padding: 30px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(233, 231, 231, 0.2);
+    }
+
+    h1 {
+      font-size: 48px;
+      margin-bottom: 20px;
+    }
+
+    button {
+      padding: 10px 20px;
+      margin: 5px;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .inc { background: #4caf50; color: white; }
+    .dec { background: #f44336; color: white; }
+    .reset { background: #2196f3; color: white; }
+  </style>
+</head>
+<body>
+
+  <div class="counter-box">
+    <h1 id="count">0</h1>
+    <button class="inc" id="increase">Increase</button>
+    <button class="dec" id="decrease">Decrease</button>
+    <button class="reset" id="reset">Reset</button>
+  </div>
+
+  <script>
+    let count = 0;
+
+    const countDisplay = document.getElementById("count");
+    const incBtn = document.getElementById("increase");
+    const decBtn = document.getElementById("decrease");
+    const resetBtn = document.getElementById("reset");
+
+    incBtn.addEventListener("click", () => {
+      count++;
+      countDisplay.textContent = count;
+    });
+
+    decBtn.addEventListener("click", () => {
+      count--;
+      countDisplay.textContent = count;
+    });
+
+    resetBtn.addEventListener("click", () => {
+      count = 0;
+      countDisplay.textContent = count;
+    });
+  </script>
+
+</body>
+</html>
